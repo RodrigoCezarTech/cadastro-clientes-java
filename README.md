@@ -1,10 +1,10 @@
-# 📇 Cadastro de Clientes - Java Console App
+# Cadastro de Clientes - Java Console App
 
 Aplicação simples de console para cadastro, listagem e busca de clientes por CPF. Desenvolvido em Java, com foco em aprendizado de lógica e organização de projetos.
 
 ---
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - Adicionar cliente (nome, CPF e e-mail)
 - Listar todos os clientes cadastrados
@@ -13,7 +13,7 @@ Aplicação simples de console para cadastro, listagem e busca de clientes por C
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Java 8+
 - VS Code (recomendado)
@@ -21,7 +21,7 @@ Aplicação simples de console para cadastro, listagem e busca de clientes por C
 
 ---
 
-## 📁 Estrutura de Pastas
+## Estrutura de Pastas
 
 cadastro-clientes-java/
 ├── bin/ ← Arquivos compilados (.class)
